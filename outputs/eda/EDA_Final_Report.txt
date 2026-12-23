@@ -1,0 +1,39 @@
+
+MUTUAL FUND ANALYTICS – EXPLORATORY DATA ANALYSIS
+
+Analysis Period: 2022–2026
+
+DATA COVERAGE
+-------------
+Mutual Fund Schemes: 40
+NAV Records: 64320
+SIP Records: 48
+AUM Records: 90
+Investor Transactions: 32778
+Category Inflow Records: 144
+Folio Records: 21
+
+VISUALIZATIONS
+--------------
+Total PNG Charts Generated: 11
+
+KEY FINDINGS
+------------
+
+1. NAV analysis covered 40 schemes from 2022-01-03 to 2026-05-29; refer to nav_trends_all_40_schemes.png.
+2. SBI Mutual Fund had the highest latest available AUM among the fund houses at 12.50 (aum_lakh_crore); refer to aum_growth.png.
+3. The highest SIP inflow in the available analysis period was ₹31,002.00 crore in December 2025; refer to sip_inflow_trend.png.
+4. Liquid recorded the highest cumulative net inflow over the available period at ₹451,275.00 crore; refer to category_inflow_heatmap.png.
+5. The 26-35 age group contributed the largest number of SIP transactions; refer to age_group_distribution.png and sip_amount_by_age_group.png.
+6. Male represented the largest investor group by SIP transaction count; refer to gender_distribution.png.
+7. Madhya Pradesh recorded the highest aggregate SIP transaction amount at ₹20,682,243.00; refer to sip_amount_by_state.png.
+8. Total folios changed from 13.26 crore to 26.12 crore over the available period; refer to folio_growth.png.
+9. The strongest positive pairwise daily-return correlation among the selected funds was 0.050 between 120505 and 120507; refer to nav_return_correlation.png.
+10. Banking had the largest aggregate sector allocation at 19.18% of the aggregated equity holdings weights; refer to sector_allocation.png.
+
+REQUIRED DELIVERABLES
+---------------------
+EDA_Analysis.ipynb
+PNG visualizations
+findings_summary.csv
+
