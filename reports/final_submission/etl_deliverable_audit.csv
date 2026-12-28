@@ -1,0 +1,6 @@
+Deliverable,File,Exists,Size KB
+Standalone ETL Script,scripts\etl_pipeline.py,True,15.55
+Initial Quality Report,reports\etl_initial_quality.csv,True,0.34
+Final Quality Report,reports\etl_final_quality.csv,True,0.34
+Cleaning Summary,reports\etl_cleaning_summary.csv,True,0.55
+ETL Validation Report,reports\etl_validation_report.csv,True,0.31

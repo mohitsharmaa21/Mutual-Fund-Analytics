@@ -1,0 +1,7 @@
+Source Table,Source Column,Referenced Table,Referenced Column
+fact_aum,date_key,dim_date,date_key
+fact_nav,date_key,dim_date,date_key
+fact_nav,fund_key,dim_fund,fund_key
+fact_performance,fund_key,dim_fund,fund_key
+fact_transactions,date_key,dim_date,date_key
+fact_transactions,fund_key,dim_fund,fund_key

@@ -1,0 +1,12 @@
+Table,Rows,Columns,Foreign Keys,Empty
+benchmark_indices,8050,3,0,False
+category_inflows,144,3,0,False
+dim_date,1608,9,0,False
+dim_fund,40,16,0,False
+fact_aum,90,6,1,False
+fact_nav,64320,5,2,False
+fact_performance,40,19,1,False
+fact_transactions,32778,16,2,False
+industry_folio_count,21,6,0,False
+monthly_sip_inflows,48,7,0,False
+portfolio_holdings,322,8,0,False

@@ -1,0 +1,10 @@
+Validation,Status
+NAV has no missing values,PASS
+NAV is positive,PASS
+No duplicate scheme-date NAV,PASS
+Transaction amounts are positive,PASS
+Transaction dates are available,PASS
+Fund master codes are unique,PASS
+Benchmark values are positive,PASS
+All 10 datasets available,PASS
+All datasets are non-empty,PASS

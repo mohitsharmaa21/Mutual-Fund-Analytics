@@ -1,0 +1,7 @@
+Folder,Exists,Files
+data\raw,True,12
+data\processed,True,10
+notebooks,True,2
+scripts,True,2
+reports,True,22
+sql,True,2

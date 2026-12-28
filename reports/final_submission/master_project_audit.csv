@@ -1,0 +1,17 @@
+Deliverable,Check,Status,Details
+D1 - ETL,Standalone Python script,PASS,
+D1 - ETL,Ten processed datasets,PASS,
+D1 - ETL,ETL quality reports,PASS,
+D1 - ETL,Reported ETL validation checks,PASS,
+D2 - Database,SQLite database exists,PASS,
+D2 - Database,SQLite integrity,PASS,
+D2 - Database,Foreign key violations,PASS,Violations: 0
+D2 - Database,Dimension and fact tables,PASS,"Dimensions: 2, Facts: 4"
+D3 - EDA,EDA notebook available,PASS,EDA_Analysis.ipynb
+D4 - Performance,Performance notebook available,PASS,Performance_Analytics.ipynb
+D4 - Performance,Performance-related CSVs detected,PASS,Files detected: 7
+D5 - Dashboard,Interactive dashboard notebook,PASS,Interactive_Dashboard.ipynb
+D5 - Dashboard,Four HTML dashboard pages,PASS,
+D5 - Dashboard,Eight filter controls implemented,PASS,Implementation claim; manually test all filters.
+D6 - Advanced Analytics,Advanced analytics notebook available,PASS,Advanced_Analytics.ipynb
+D6 - Advanced Analytics,Risk-related CSVs detected,PASS,Files detected: 4
